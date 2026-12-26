@@ -40,7 +40,9 @@ header p{text-shadow:0 1px 3px #000,0 0 12px #000}
 .get{display:inline-flex;align-items:center;gap:14px;margin:30px 0 14px;padding:13px 26px 13px 18px;border:2px solid var(--red);border-radius:10px;background:#262626;color:#fff;font-size:24px;font-weight:500;text-decoration:none;box-shadow:0 8px 24px #0009}
 .get:hover{background:var(--red);color:#fff}
 .get img{width:36px}
-.small{font-size:17px;color:#d5cfc2}
+.small{font-size:17px;color:#d5cfc2;text-wrap:balance}
+.small+.small{margin-top:56px}
+.small a{white-space:nowrap}
 .card{width:100%;box-shadow:0 24px 60px #000c,0 0 0 1px #000}
 
 main section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:64px;align-items:center;padding-block:72px}
@@ -62,6 +64,7 @@ footer nav a{padding-block:8px}
  header .in{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;gap:36px;min-height:0;padding-block:44px 52px}
  h1{justify-content:center;font-size:clamp(44px,13.5vw,84px)}
  .how{margin-inline:auto}
+ .small+.small{margin-top:36px}
  .card{max-width:400px}
  main section{grid-template-columns:minmax(0,1fr);gap:28px;padding-block:52px}
  .flip>img{order:0}
@@ -76,6 +79,7 @@ footer nav a{padding-block:8px}
   <p class="how">Hover over an item and press your keybind. Vaaluate looks it up on the trade site and shows you a price in game.</p>
   <a class="get" href="https://github.com/Vaaluate/Vaaluate/releases/latest/download/Vaaluate-Setup.exe"><img src="files/icon.png" alt="">Download for Windows</a>
   <p class="small">Free, for Windows 10 and 11. <a href="https://github.com/Vaaluate/Vaaluate">See it on GitHub</a></p>
+  <p class="small">Early version. Found a bug? <a href="https://github.com/Vaaluate/Vaaluate/issues/new/choose">Let me know</a>.</p>
  </div>
  <img class="card" src="files/price-check.png" width="840" height="1130" alt="A price check of a pair of boots: the item's lines with the searched ones highlighted, its top rolls marked, and a price of 6 divine underneath">
 </div></header>
