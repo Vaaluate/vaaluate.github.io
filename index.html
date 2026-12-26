@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Vaaluate</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Open source lightweight price checker for Path of Exile 2.">
+<meta name="theme-color" content="#100f0c">
+<meta property="og:title" content="Vaaluate">
+<meta property="og:description" content="Open source lightweight price checker for Path of Exile 2.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vaaluate.github.io/">
+<meta property="og:image" content="https://vaaluate.github.io/files/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="files/icon.png">
+<style>
+@font-face{font-family:"Alegreya Sans";font-weight:400;font-display:swap;src:url(files/alegreya-sans-latin-400-normal.woff2)}
+@font-face{font-family:"Alegreya Sans";font-weight:500;font-display:swap;src:url(files/alegreya-sans-latin-500-normal.woff2)}
+@font-face{font-family:"Alegreya Sans";font-weight:700;font-display:swap;src:url(files/alegreya-sans-latin-700-normal.woff2)}
+@font-face{font-family:"Alegreya SC";font-weight:700;font-display:swap;src:url(files/alegreya-sc-latin-700-normal.woff2)}
+:root{color-scheme:dark;--bg:#100f0c;--ink:#e8e4da;--dim:#b3ac9d;--gold:#ecd6a4;--edge:#5a4522;--red:#ff335f}
+*{box-sizing:border-box;min-width:0;margin:0}
+body{background:var(--bg);color:var(--ink);font:400 19px/1.5 "Alegreya Sans",sans-serif;font-variant-numeric:lining-nums}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{color:var(--red)}
+:focus-visible{outline:2px solid #fff;outline-offset:4px}
+.in{width:min(1120px,100% - 40px);margin-inline:auto}
+h1,h2{font-family:"Alegreya SC",serif;font-weight:700;color:var(--gold);line-height:1.05}
+h2{font-size:34px;margin-bottom:12px}
+kbd{font:inherit;font-weight:700;color:#fff;white-space:nowrap}
+
+header{background:linear-gradient(#0a0908a0,#0a090870),url(files/stone.webp) center/cover #1b1b1d;border-bottom:1px solid var(--edge)}
+header .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,410px);gap:48px;align-items:center;min-height:min(100vh,860px);padding-block:48px}
+h1{display:flex;align-items:center;gap:.16em;font-size:clamp(46px,7.4vw,88px);text-shadow:0 2px 0 #1a0d06,0 6px 18px #000}
+h1 img{width:1.25em;flex:none;margin-left:-.12em;filter:drop-shadow(0 0 .14em #ff1030a0)}
+header p{text-shadow:0 1px 3px #000,0 0 12px #000}
+.what{font-size:25px;font-weight:500;line-height:1.3;color:#fff;margin:20px 0 10px}
+.how{max-width:27em}
+.get{display:inline-flex;align-items:center;gap:14px;margin:30px 0 14px;padding:13px 26px 13px 18px;border:2px solid var(--red);border-radius:10px;background:#262626;color:#fff;font-size:24px;font-weight:500;text-decoration:none;box-shadow:0 8px 24px #0009}
+.get:hover{background:var(--red);color:#fff}
+.get img{width:36px}
+.small{font-size:17px;color:#d5cfc2}
+.card{width:100%;box-shadow:0 24px 60px #000c,0 0 0 1px #000}
+
+main section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:64px;align-items:center;padding-block:72px}
+main section+section{border-top:1px solid #3a2d17}
+main section:last-child{align-items:start}
+main p{max-width:30em;color:var(--dim)}
+main p+p{margin-top:12px}
+main img{margin-inline:auto;width:100%;max-width:480px;border:1px solid #3a2d17}
+main .tall{max-width:390px}
+.flip>img{order:-1}
+ul{padding:0;list-style:none;color:var(--dim)}
+li{padding:11px 0;border-top:1px solid #2a2214}
+li:first-child{border:0}
+
+footer{border-top:1px solid var(--edge);background:#080706;padding-block:32px;font-size:17px;color:var(--dim)}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 28px;margin-bottom:14px;color:var(--ink)}
+footer nav a{padding-block:8px}
+@media(max-width:820px){
+ header .in{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;gap:36px;min-height:0;padding-block:44px 52px}
+ h1{justify-content:center;font-size:clamp(44px,13.5vw,84px)}
+ .how{margin-inline:auto}
+ .card{max-width:400px}
+ main section{grid-template-columns:minmax(0,1fr);gap:28px;padding-block:52px}
+ .flip>img{order:0}
+}
+</style>
+</head>
+<body>
+<header><div class="in">
+ <div>
+  <h1><img src="files/v.webp" alt="">Vaaluate</h1>
+  <p class="what">Open source lightweight price checker for Path of Exile 2</p>
+  <p class="how">Hover over an item and press your keybind. Vaaluate looks it up on the trade site and shows you a price in game.</p>
+  <a class="get" href="https://github.com/Vaaluate/Vaaluate/releases/latest/download/Vaaluate-Setup.exe"><img src="files/icon.png" alt="">Download for Windows</a>
+  <p class="small">Free, for Windows 10 and 11. <a href="https://github.com/Vaaluate/Vaaluate">See it on GitHub</a></p>
+ </div>
+ <img class="card" src="files/price-check.png" width="840" height="1130" alt="A price check of a pair of boots: the item's lines with the searched ones highlighted, its top rolls marked, and a price of 6 divine underneath">
+</div></header>
+<main class="in">
+ <section>
+  <div>
+   <h2>Expedition Price Checker</h2>
+   <p>See what each Runeshape reward is worth, right beside it.</p>
+   <p>Open the Runeshape Combinations window and press <kbd>Ctrl+Shift+D</kbd>.</p>
+  </div>
+  <img src="files/runeshape.png" width="538" height="384" alt="The Runeshape Combinations window with a price in exalted beside each of its seven rewards, the dearest in red">
+ </section>
+ <section class="flip">
+  <div>
+   <h2>Waystone Checker</h2>
+   <p>Warns you about the mods that are dangerous for your build.</p>
+   <p>Hover over a waystone and press <kbd>Ctrl+Shift+W</kbd>. Click any mod that's dangerous for you, and it shows in red at the top from then on.</p>
+  </div>
+  <img class="tall" src="files/waystone.png" width="840" height="1028" alt="The waystone screen: 2 dangerous mods in red at the top, then the other mods, then pack size, waystone drop chance, revives, monster rarity and monster effectiveness">
+ </section>
+ <section>
+  <div>
+   <h2>Installing it</h2>
+   <p>Run the installer, start the game and check an item with <kbd>Ctrl+D</kbd>. You can change the keybind in Settings.</p>
+   <p>If Windows warns you, click <kbd>More info</kbd>, then <kbd>Run anyway</kbd>. The app isn't signed yet.</p>
+   <p>Needs 64-bit Windows, and the game in English, in windowed or borderless mode.</p>
+  </div>
+  <div>
+   <h2>Is it safe to use?</h2>
+   <ul>
+    <li>Never asks for your password, and has no tracking.</li>
+    <li>Never changes the game or reads its memory.</li>
+    <li>Only looks at your screen when you press the Runeshape key, and only inside the box you marked.</li>
+    <li>Abides by all of the trade site's request limits.</li>
+   </ul>
+  </div>
+ </section>
+</main>
+<footer><div class="in">
+ <nav><a href="https://github.com/Vaaluate/Vaaluate">GitHub</a><a href="https://github.com/Vaaluate/Vaaluate/blob/main/docs/HOW_IT_WORKS.md">How it all works</a><a href="https://github.com/Vaaluate/Vaaluate/issues/new?template=feedback.yml">Send feedback</a></nav>
+ <p>Item pictures belong to Grinding Gear Games. This product isn't affiliated with or endorsed by Grinding Gear Games in any way.</p>
+</div></footer>
+</body>
+</html>
